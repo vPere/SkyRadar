@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- sweep wedge trailing the beam (beam at 50 degrees) -->
+    <path
+        android:fillColor="#5539FF6A"
+        android:pathData="M54,54 L54,24 A30,30 0 0,1 76.98,34.72 Z" />
+    <!-- inner ring and crosshair -->
+    <path
+        android:strokeColor="#1F8F3F"
+        android:strokeWidth="1.5"
+        android:pathData="M54,39 A15,15 0 1,1 54,69 A15,15 0 1,1 54,39 Z" />
+    <path
+        android:strokeColor="#1F8F3F"
+        android:strokeWidth="1"
+        android:pathData="M54,24 L54,84 M24,54 L84,54" />
+    <!-- outer ring -->
+    <path
+        android:strokeColor="#39FF6A"
+        android:strokeWidth="2.5"
+        android:pathData="M54,24 A30,30 0 1,1 54,84 A30,30 0 1,1 54,24 Z" />
+    <!-- beam -->
+    <path
+        android:strokeColor="#39FF6A"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M54,54 L76.98,34.72" />
+    <!-- contacts -->
+    <path
+        android:fillColor="#39FF6A"
+        android:pathData="M63,40 h4 v4 h-4 Z" />
+    <path
+        android:fillColor="#FFB31A"
+        android:pathData="M42,59 l3,3 l-3,3 l-3,-3 Z" />
+</vector>
